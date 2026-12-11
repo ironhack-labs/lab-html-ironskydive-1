@@ -1,0 +1,192 @@
+
+/* GENERAL STYLES */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+h1, h2, h3, h4, h5 {
+  margin-top: 0;
+}
+
+section {
+  padding: 40px 20px;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* NAVIGATION */
+nav {
+  background-color: #1f3b4d;
+  padding: 15px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* HEADER */
+header {
+  background-color: #e6f2f5;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+header img {
+  width: 250px;
+}
+
+header h2 {
+  color: #1f3b4d;
+  font-size: 30px;
+}
+
+header aside {
+  margin-top: 30px;
+  font-style: italic;
+}
+
+/* FIRST SECTION */
+body > section:first-of-type {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  text-align: center;
+  background-color: #f5f5f5;
+}
+
+body > section:first-of-type article {
+  flex: 1;
+}
+
+a {
+  color: #168aad;
+}
+
+/* DAY STRUCTURE */
+#structure {
+  text-align: center;
+}
+
+#structure div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+#structure article {
+  flex: 1 1 200px;
+}
+
+#structure img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+
+/* TEAM */
+#team {
+  background-color: #e6f2f5;
+  text-align: center;
+}
+
+#team div {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+#team article {
+  flex: 1 1 200px;
+}
+
+#team img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* SCHEDULE */
+#schedule {
+  text-align: center;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 15px;
+}
+
+th {
+  background-color: #1f3b4d;
+  color: white;
+}
+
+/* FOOTER */
+footer {
+  background-color: #1f3b4d;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  body > section:first-of-type {
+    flex-direction: column;
+  }
+
+  #structure div,
+  #team div {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+  th, td {
+    padding: 8px 4px;
+  }
+}
