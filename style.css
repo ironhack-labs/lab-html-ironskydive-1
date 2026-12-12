@@ -1,192 +1,154 @@
 
-/* GENERAL STYLES */
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css?family=Roboto+Condensed:700|Roboto:100,300,700');
+
+/* GENERAL SETTINGS */
+html,
 body {
-  font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
-  color: #333;
 }
 
-h1, h2, h3, h4, h5 {
-  margin-top: 0;
+body {
+  font-family: 'Roboto', sans-serif;
+  font-size: 10px;
+  line-height: 3.5em;
+  font-weight: 300;
 }
 
-section {
-  padding: 40px 20px;
+/* HEADINGS */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Roboto Condensed', sans-serif;
 }
 
-img {
-  max-width: 100%;
+h1 {
+  font-size: 9em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: 5em;
+  text-align: center;
+  text-transform: uppercase;
+  line-height: 4em;
+}
+
+h3 {
+  font-size: 4.2em;
+  text-align: center;
+  line-height: 1em;
+}
+
+h4 {
+  font-size: 1.5em;
+  letter-spacing: 0.4px;
+  line-height: 1em;
+}
+
+h5 {
+  font-size: 1.2em;
+  line-height: 1em;
 }
 
 /* NAVIGATION */
-nav {
-  background-color: #1f3b4d;
-  padding: 15px;
+.nav-bar {
+  background-color: rgb(25, 33, 41);
 }
 
-nav ul {
-  list-style: none;
-  display: flex;
-  justify-content: center;
-  gap: 40px;
-  margin: 0;
-  padding: 0;
-}
-
-nav a {
+.nav-bar a {
   color: white;
   text-decoration: none;
-  font-weight: bold;
+  font-size: 2em;
 }
 
 /* HEADER */
-header {
-  background-color: #e6f2f5;
-  text-align: center;
-  padding: 50px 20px;
+.header {
+  background-image: url('https://s3-eu-west-1.amazonaws.com/ih-materials/uploads/ironhack-skydive-background.jpg');
+  background-position: 0 0;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 650px;
 }
 
-header img {
-  width: 250px;
+.header h2 {
+  color: white;
+  text-shadow: #020819 8px -20px 9px;
 }
 
-header h2 {
-  color: #1f3b4d;
-  font-size: 30px;
+.quote {
+  font-size: 2.5em;
 }
 
-header aside {
-  margin-top: 30px;
-  font-style: italic;
-}
-
-/* FIRST SECTION */
-body > section:first-of-type {
-  display: flex;
-  justify-content: space-around;
-  gap: 30px;
-  text-align: center;
-  background-color: #f5f5f5;
-}
-
-body > section:first-of-type article {
-  flex: 1;
-}
-
-a {
-  color: #168aad;
-}
-
-/* DAY STRUCTURE */
-#structure {
-  text-align: center;
-}
-
-#structure div {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 25px;
-}
-
-#structure article {
-  flex: 1 1 200px;
-}
-
-#structure img {
-  width: 150px;
-  height: 150px;
-  object-fit: contain;
-}
-
-/* TEAM */
-#team {
-  background-color: #e6f2f5;
-  text-align: center;
-}
-
-#team div {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 40px;
-}
-
-#team article {
-  flex: 1 1 200px;
-}
-
-#team img {
-  width: 180px;
-  height: 180px;
-  object-fit: cover;
-  border-radius: 50%;
-}
-
-/* SCHEDULE */
-#schedule {
-  text-align: center;
-}
-
-table {
-  border-collapse: collapse;
-  width: 100%;
-  max-width: 900px;
-  margin: 30px auto;
-}
-
-th, td {
-  border: 1px solid #ccc;
-  padding: 15px;
-}
-
-th {
-  background-color: #1f3b4d;
+/* GENERAL INFORMATION */
+.dark-background {
+  background-color: rgb(25, 33, 41);
   color: white;
 }
 
-/* FOOTER */
-footer {
-  background-color: #1f3b4d;
-  color: white;
-  padding: 30px 20px;
+#general-information .text {
+  font-size: 2em;
+  font-weight: 100;
   text-align: center;
 }
 
-footer ul {
-  list-style: none;
-  padding: 0;
-}
-
-footer a {
+.link-btn {
+  background-color: rgb(67, 163, 230);
   color: white;
+  font-family: 'Roboto Condensed', sans-serif;
+  font-size: 2em;
+  letter-spacing: 0.5px;
+  text-align: center;
   text-decoration: none;
 }
 
-/* MOBILE RESPONSIVENESS */
-@media (max-width: 600px) {
-  nav ul {
-    flex-direction: column;
-    align-items: center;
-    gap: 15px;
-  }
+/* STRUCTURE */
+.service-box {
+  font-size: 1.7em;
+  text-align: center;
+}
 
-  body > section:first-of-type {
-    flex-direction: column;
-  }
+.service-box img {
+  width: 125px;
+}
 
-  #structure div,
-  #team div {
-    flex-direction: column;
-    align-items: center;
-  }
+/* TEAM */
+#team .section-text {
+  font-size: 1.9em;
+  text-align: center;
+}
 
-  table {
-    font-size: 12px;
-  }
+#team .member-name {
+  font-size: 1.5em;
+  font-weight: 700;
+}
 
-  th, td {
-    padding: 8px 4px;
-  }
+#team img {
+  width: 250px;
+  height: 180px;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  font-size: 1.9em;
+}
+
+.address {
+  font-style: normal;
+  font-size: 0.8em;
+}
+
+.footer a {
+  color: rgb(67, 163, 230);
+  text-decoration: none;
+}
+
+.footer ul {
+  list-style: none;
 }
